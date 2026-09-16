@@ -1,4 +1,5 @@
 # Welcome to the TownOfHost-Temp Wiki!
+<img width="auto" height="auto" alt="TownOfHost-Temp" src="https://github.com/user-attachments/assets/e14f7240-1448-4250-bbbb-dfa91d841cb6" />
 
 誤字脱字があったら指摘してくれると嬉しいです！
 
