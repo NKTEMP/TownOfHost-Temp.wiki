@@ -46,7 +46,7 @@ Modが使えなくなるよ!<br>
 その処罰に値する利用方法をしないよ！！<br>
 ってことです。
 
-**TownOfHost-Pkoの開発者**<br>
+**TownOfHost-Tempの開発者**<br>
 　てんぷら<br>
 　　[GitHub](https://github.com/NKTEMP)<br>
 　あけぼの<br>
