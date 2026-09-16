@@ -1,5 +1,7 @@
 [Home](https://github.com/NKTEMP/TownOfHost-Temp/wiki)<br>
 
+***
+
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
@@ -321,4 +323,4 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
 </ul>
-</details >
+</details>
