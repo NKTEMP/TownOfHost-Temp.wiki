@@ -103,6 +103,7 @@
 <h4>TOH-Tempで追加された役職</h4>
 <ul>
   <li>[[鍵師]]</li>
+  <li>[[検死官]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
