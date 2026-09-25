@@ -325,3 +325,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
 </ul>
 </details>
+
+***
+
+[Wikiページの使い方](https://github.com/NKTEMP/TownOfHost-Temp/wiki/Wiki%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
