@@ -1,1 +1,0 @@
-[Wikiページの記述について](https://github.com/NKTEMP/TownOfHost-Temp/wiki/Wiki%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
