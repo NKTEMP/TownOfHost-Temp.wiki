@@ -8,6 +8,7 @@
 <h4>TOH-Tempで追加された役職</h4>
 <ul>
   <li>[[歩爆魔]]</li>
+　<li>[[イビルゲッサー]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
