@@ -74,7 +74,7 @@
 <summary>マッドメイト系役職</summary>
 <h4>TOH-Tempで追加された役職</h4>
 <ul>
-  <li>なし</li>
+  <li>[[マッドゲッサー]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
