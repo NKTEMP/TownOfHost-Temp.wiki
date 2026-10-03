@@ -105,6 +105,7 @@
 <ul>
   <li>[[鍵師]]</li>
   <li>[[検死官]]</li>
+  <li>[[ナイスゲッサー]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
@@ -168,7 +169,7 @@
 <summary>ニュートラル陣営</summary>
 <h4>TOH-Tempで追加された役職</h4>
 <ul>
-  <li>なし</li>
+  <li>[[ジャッカルゲッサー]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
